@@ -63,10 +63,15 @@ TwitchとYouTubeの配信を手伝う、Windows用の無料アプリです。コ
 
 ## ファイルが本物か確かめる
 
-PowerShellで次を実行し、出た文字が[最新版のページ](https://github.com/enjoyallthegame-ship-it/yo_fun_Studio/releases/latest)のSHA-256と同じなら、改ざんされていません。
+PowerShellで次を実行し、出た文字が下と同じなら、改ざんされていません（大文字と小文字の違いは気にしなくて大丈夫です）。
 
 ```
 Get-FileHash .\yo_funStudio_v3.34_win64.zip
+```
+
+```
+28b881edf1cc6ec49bf75cb33d49689314d3d0a04153b9811dc3406645fa0a72  yo_funStudio_v3.34_win64.zip
+0d4dadc52724088c175d8c90b1ca18391ee5b3ef80ba2f53f290b11a540e6531  yo_funStudio_manual.pdf
 ```
 
 ## 権利について
