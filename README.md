@@ -6,7 +6,7 @@ TwitchとYouTubeの配信を手伝う、Windows用の無料アプリです。コ
 
 ## ダウンロード
 
-1. [最新版のページ](https://github.com/enjoyallthegame-ship-it/yo_fun_Studio/releases/latest)を開き、`yo_funStudio_v3.64_win64.zip` を押します。
+1. [最新版のページ](https://github.com/enjoyallthegame-ship-it/yo_fun_Studio/releases/latest)を開き、名前が `win64.zip` で終わるファイルを押します。
 2. ZIPを右クリックして「すべて展開」を選び、好きな場所に解凍します。ZIPの中から直接開くと動きません。
 3. `yo_funStudio.exe` をダブルクリックします。操作画面がブラウザで開きます。
 
@@ -23,7 +23,7 @@ TwitchとYouTubeの配信を手伝う、Windows用の無料アプリです。コ
 | 字幕と翻訳 | 話した言葉を字幕にし、2つの言語まで訳す。海外のコメントも日本語にする。訳をチャットに流すこともできる |
 | お礼の演出 | フォロー、サブスク、ギフト、ビッツ、レイド、連続視聴、巨大スタンプなどに、画面いっぱいのお礼を出す。音も種類ごとに選べる |
 | スロット風の演出 | スーパーチャットやギフトで画面が割れ、金属の金額が飛び出す。金額、個数、名前は自動で切り替わる。最初はオフ |
-| 読み上げ | 棒読みちゃん、VOICEVOX、ブラウザの声で読む。スタンプの読み方も決められる |
+| 読み上げ | 棒読みちゃん、VOICEVOX、ブラウザの声で読む。スタンプは、まとめても1つずつでも読み方を決められる |
 | AI相棒 | コメント、イベント、選んだチャンネルポイントに、AIが画面とチャットで返事をする。名前を付けて、声で呼べる。性格は19種類 |
 | 参加型 | 順番待ちの管理。Twitchのチャンネルポイントを参加券にできる |
 | 場面 | 配信開始前、休憩中、エンドロール、時計、アンケートの結果 |
@@ -80,12 +80,12 @@ v3.59までの版からは、手で入れ替えます。アプリを終了し、
 PowerShellで次を実行し、出た文字が下と同じなら、改ざんされていません（大文字と小文字の違いは気にしなくて大丈夫です）。
 
 ```
-Get-FileHash .\yo_funStudio_v3.64_win64.zip
+Get-FileHash .\yo_funStudio_v3.65_win64.zip
 ```
 
 ```
-13c7c8f20c0e2c86ccfc038ff5ef6fae8130d26ff6af1ecbcb1f69bed43f73e7  yo_funStudio_v3.64_win64.zip
-1a0473fa84d6d4b8c1dcd26f4a8f87148c1d3bea1340cd1ad05f6fe655c04d34  yo_funStudio_manual.pdf
+b248d39180cfe403b505fd9b60256f2ab0b0c7f018dbd5548fea6627617a904d  yo_funStudio_v3.65_win64.zip
+3568604121d384901c2790094c46083c75532642520221e48b3ee43508ab8ce9  yo_funStudio_manual.pdf
 ```
 
 ## 権利について
