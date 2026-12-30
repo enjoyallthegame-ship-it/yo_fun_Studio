@@ -338,3 +338,10 @@ Apache License 2.0 (Kanaria v1.0, sherpa-onnx)
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+
+------------------------------------------------------------
+スロット風の演出の金の数字と、金属の数字の絵は、次の書体の形をもとに作りました。
+Kanit (Copyright 2020 The Kanit Project Authors, https://github.com/cadsondemak/kanit)
+Noto Sans (Copyright The Noto Project Authors, https://github.com/notofonts)
+どちらも SIL Open Font License, Version 1.1 です。 https://openfontlicense.org
