@@ -345,3 +345,30 @@ Apache License 2.0 (Kanaria v1.0, sherpa-onnx)
 Kanit (Copyright 2020 The Kanit Project Authors, https://github.com/cadsondemak/kanit)
 Noto Sans (Copyright The Noto Project Authors, https://github.com/notofonts)
 どちらも SIL Open Font License, Version 1.1 です。 https://openfontlicense.org
+
+------------------------------------------------------------
+カーテンの影で、人の形を見分ける部分
+MediaPipe Tasks Vision (Google) : Apache License 2.0
+Copyright The MediaPipe Authors. https://github.com/google-ai-edge/mediapipe
+web/js/vendor/mediapipe/ にあります。利用状況をGoogleへ送る部分を止めるため、vision.js を変更しています。
+ライセンスの全文と、MediaPipeが使っているほかのソフトの権利表示は、ZIPの中の次のファイルにあります。
+web/js/vendor/mediapipe/LICENSE
+web/js/vendor/mediapipe/NOTICE
+
+------------------------------------------------------------
+ボタンのアイコン / Icons
+
+icons.js — ボタンに付けるアイコン。Lucide（https://lucide.dev）の一部。
+
+ISC License  Copyright (c) 2026 Lucide Icons and Contributors
+Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted,
+provided that the above copyright notice and this permission notice appear in all copies.
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR
+CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT,
+NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+一部は Feather（MIT License, Copyright (c) 2013-present Cole Bemis）から。Permission is hereby granted, free of charge, to any person
+obtaining a copy of this software to deal in the Software without restriction, provided that this copyright notice and this
+permission notice are included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT
+WARRANTY OF ANY KIND.
